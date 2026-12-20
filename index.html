@@ -1,5 +1,20 @@
 <!DOCTYPE html>
 <html  >
+<style>
+    .email-mobile {
+        display: none;
+    }
+
+    @media (max-width: 991px) {
+        .email-desktop {
+            display: none;
+        }
+
+        .email-mobile {
+            display: inline;
+        }
+    }
+</style>
 <head>
   <!-- Site made with Mobirise Website Builder v6.3.0, https://mobirise.com -->
   <meta charset="UTF-8">
@@ -55,7 +70,13 @@
 						<img src="assets/images/binaryicorn-blue-big-174x137.png" alt="" style="height: 3.3rem;">
 					
 				</span>
-				<span class="navbar-caption-wrap"><a class="navbar-caption text-warning text-primary display-4" href="mailto:paul.disberg@monash.edu">paul.disberg@monash.edu</a></span>
+				<span class="navbar-caption-wrap">
+                                <a class="navbar-caption text-warning text-primary display-4"
+                                          href="mailto:paul.disberg@monash.edu">
+                                          <span class="email-desktop">paul.disberg@monash.edu</span>
+                                          <span class="email-mobile">paul.disberg @monash.edu</span>
+                                </a>
+</span>
 			</div>
 			<button class="navbar-toggler" type="button" data-toggle="collapse" data-bs-toggle="collapse" data-target="#navbarSupportedContent" data-bs-target="#navbarSupportedContent" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
 				<div class="hamburger">
